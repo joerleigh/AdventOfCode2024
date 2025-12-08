@@ -21,6 +21,7 @@ class Map:
         return len(self.map_string)
 
     def cols(self) -> int:
+        """Number of columns in the map"""
         return len(self.map_string[0])
 
     def value(self, location: Vector) -> str | None:
